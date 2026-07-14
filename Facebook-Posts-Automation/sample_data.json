@@ -1,0 +1,10 @@
+{
+    "posts":[
+        {"msg":"Hello from the automation bot! This is a test post.", "media":""},
+        {"msg":"Check out this amazing content!", "media":""}
+    ],
+    "targets":[
+        {"target": "https://www.facebook.com/groups/189076xxxx"},
+        {"target": "https://www.facebook.com/groups/189076yyyy"}
+    ]
+}
