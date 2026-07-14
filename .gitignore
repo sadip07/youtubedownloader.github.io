@@ -1,29 +1,6 @@
 ```
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Dependencies
-venv/
-.venv/
-.env
-.env.local
-*.env.*
-
-# Logs
-*.log
-
-# Editor/IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-*.tmp
-
-# Build/distribution artifacts
-dist/
-build/
-*.egg-info/
+# Shell script backup/swap files
+*.sh.swp
+*.sh.swo
+*.sh~
 ```
